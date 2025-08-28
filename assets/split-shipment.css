@@ -1,0 +1,282 @@
+/* 
+ * Split Shipment Styles for Swell B2B
+ * File: assets/split-shipment.css
+ * 
+ * Instructions:
+ * 1. Create file: touch assets/split-shipment.css
+ * 2. Copy this entire CSS code into that file
+ * 3. Save the file
+ */
+
+/* Main split shipment notice */
+.split-shipment-notice {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  font-family: inherit;
+}
+
+.split-shipment-info h3 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #495057;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.split-shipment-info p {
+  margin: 0 0 16px 0;
+  color: #6c757d;
+  font-size: 14px;
+}
+
+/* Shipment groups container */
+.shipment-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Individual shipment group */
+.shipment-group {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 16px;
+  position: relative;
+}
+
+.shipment-group.standard {
+  border-left: 4px solid #28a745;
+}
+
+.shipment-group.customized {
+  border-left: 4px solid #fd7e14;
+}
+
+/* Group header */
+.group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.group-header strong {
+  color: #212529;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.timeline {
+  background: #e9ecef;
+  color: #495057;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.shipment-group.standard .timeline {
+  background: #d4edda;
+  color: #155724;
+}
+
+.shipment-group.customized .timeline {
+  background: #ffecd1;
+  color: #8b4513;
+}
+
+/* Group items list */
+.group-items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.group-items li {
+  color: #6c757d;
+  font-size: 13px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.group-items li:last-child {
+  border-bottom: none;
+}
+
+/* Split shipment note */
+.split-shipment-note {
+  margin: 16px 0 0 0 !important;
+  text-align: center;
+  font-style: italic;
+}
+
+.split-shipment-note small {
+  color: #868e96;
+}
+
+/* Individual cart item shipping timeline */
+.shipping-timeline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 6px 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.shipping-timeline.standard {
+  background: #d4edda;
+}
+
+.shipping-timeline.customized {
+  background: #ffecd1;
+}
+
+.timeline-icon {
+  font-size: 12px;
+}
+
+.timeline-text {
+  color: #495057;
+  font-weight: 500;
+}
+
+.shipping-timeline.standard .timeline-text {
+  color: #155724;
+}
+
+.shipping-timeline.customized .timeline-text {
+  color: #8b4513;
+}
+
+/* Customization notice (when adding products) */
+.customization-notice {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+  background: white;
+  border: 1px solid #fd7e14;
+  border-radius: 6px;
+  padding: 12px 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideInRight 0.3s ease-out;
+}
+
+.notice-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.notice-icon {
+  font-size: 16px;
+}
+
+.notice-text {
+  color: #495057;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .split-shipment-notice {
+    padding: 16px;
+  }
+  
+  .shipment-groups {
+    gap: 12px;
+  }
+  
+  .shipment-group {
+    padding: 12px;
+  }
+  
+  .group-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  
+  .customization-notice {
+    right: 10px;
+    left: 10px;
+    top: 10px;
+  }
+}
+
+/* Animation for notification */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Integration with common Shopify theme patterns */
+
+/* Dawn theme compatibility */
+.cart__items .split-shipment-notice:first-child {
+  margin-top: 0;
+}
+
+/* Drawer cart compatibility */
+.drawer__contents .split-shipment-notice {
+  margin: 0 0 20px 0;
+}
+
+.drawer__item .shipping-timeline {
+  margin-top: 6px;
+  font-size: 11px;
+}
+
+/* Brooklyn/Debut theme compatibility */
+.cart-item .shipping-timeline {
+  margin-top: 8px;
+}
+
+.cart-item__details .shipping-timeline {
+  margin-left: 0;
+}
+
+/* Minimal theme compatibility */
+.cart__item-details .shipping-timeline {
+  border-top: 1px solid #e9ecef;
+  margin-top: 8px;
+  padding-top: 8px;
+}
+
+/* Ensure proper spacing in different cart layouts */
+.cart tbody .split-shipment-notice {
+  display: block;
+  margin: 20px 0;
+}
+
+.cart tbody .split-shipment-notice td {
+  padding: 0;
+}
+
+/* Print styles - hide split shipment info in print */
+@media print {
+  .split-shipment-notice,
+  .shipping-timeline,
+  .customization-notice {
+    display: none !important;
+  }
+}
