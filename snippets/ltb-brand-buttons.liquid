@@ -1,0 +1,75 @@
+{%liquid
+     assign title = brand_buttons.settings.bb_heading
+     assign radius = brand_buttons.settings.bb_radius
+     assign border_color = brand_buttons.settings.bb_border_color 
+     assign background_color = brand_buttons.settings.bb_background
+     assign text_color = brand_buttons.settings.bb_text_color
+     assign image_width = brand_buttons.settings.bb_image_width
+     assign border_width = brand_buttons.settings.bb_stroke
+     
+%}
+
+<style>
+    .brand-buttons {
+        display: flex;
+        gap: 8px;
+        align-items: stretch;
+        justify-content: flex-start;
+    }
+
+    .brand-title {
+        margin-bottom: 1rem;
+    }
+
+    .brand-button {
+        border-radius: {{ radius | append: 'px' }};
+        border-color: {{ border_color }};
+        border-width: {{ border_width | append: 'px' }};
+        background-color: transparent;
+        background: {{ background_color }};
+        color: {{text_color}};
+        padding-block-start: var(--spacing-2-5);
+        padding-block-end: var(--spacing-2-5);
+        padding-inline-start: var(--spacing-5);
+        padding-inline-end: var(--spacing-5);
+        display: flex;
+        align-items: center;
+    }
+</style>
+
+<div class="site-tabs">
+    
+    
+    <h4 class="h6 brand-title">{{ title }}</h4>
+    <div class="brand-buttons" style="flex-direction: {{ brand_buttons.settings.bb_direction }}">
+        {% if brand_buttons.settings.bb_label_1 != blank or brand_buttons.settings.bb_image_1.src != blank  %}
+        <a href="{{ brand_buttons.settings.bb_url_1 }}" class="button brand-button" style="font-size: {{ brand_buttons.settings.bb_font_size | append: 'px' }}; padding-inline-start: {{brand_buttons.settings.bb_padding | append:'px' }}; padding-inline-end: {{brand_buttons.settings.bb_padding | append:'px' }};"> 
+            {% if brand_buttons.settings.bb_image_1.src != blank %}
+                {{ brand_buttons.settings.bb_image_1 | image_url: width: brand_buttons.settings.bb_image_width  | image_tag  }}
+            {% else %}
+                {{ brand_buttons.settings.bb_label_1 }}
+            {% endif %}
+        </a>
+        {% endif %}
+
+        {% if brand_buttons.settings.bb_label_2 != blank or brand_buttons.settings.bb_label_2.src != blank  %}
+        <a href="{{ brand_buttons.settings.bb_url_2 }}" class="button brand-button" style="font-size: {{ brand_buttons.settings.bb_font_size | append: 'px' }}; padding-inline-start: {{brand_buttons.settings.bb_padding | append:'px' }}; padding-inline-end: {{brand_buttons.settings.bb_padding | append:'px' }};"> 
+            {% if brand_buttons.settings.bb_image_2.src != blank %}
+                {{ brand_buttons.settings.bb_image_2 | image_url: width: brand_buttons.settings.bb_image_width  | image_tag  }}
+            {% else %}
+                {{ brand_buttons.settings.bb_label_2 }}
+            {% endif %}        
+        </a>
+        {% endif %}
+
+        {% if brand_buttons.settings.bb_label_3 != blank or brand_buttons.settings.bb_image_3.src != blank  %}
+        <a href="{{ brand_buttons.settings.bb_url_3 }}" class="button brand-button" style="font-size: {{ brand_buttons.settings.bb_font_size | append: 'px' }}; padding-inline-start: {{brand_buttons.settings.bb_padding | append:'px' }}; padding-inline-end: {{brand_buttons.settings.bb_padding | append:'px' }};"> 
+            {% if brand_buttons.settings.bb_image_3.src != blank  %}
+                {{ brand_buttons.settings.bb_image_3 | image_url: width: brand_buttons.settings.bb_image_width  | image_tag  }}
+            {% else %}
+                {{ brand_buttons.settings.bb_label_3 }}
+            {% endif %}
+        </a>
+        {% endif %}
+    </div>
+</div>

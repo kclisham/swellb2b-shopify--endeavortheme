@@ -1,0 +1,215 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "contact": {
+      "type": "contact",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "subheading": "Contact Us",
+        "title": "Do you have any question?",
+        "content": "<p>Our S'well Customer Service department strives to make sure that all of your needs and questions are met with the friendliest and highest caliber of service possible. Please contact us with any questions or comments you have and we'll be happy to assist you.<\/p>",
+        "text_position": "start",
+        "contact_form_size": "large",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "contact_background": "",
+        "contact_text_color": "",
+        "button_background": "",
+        "button_text_color": ""
+      }
+    },
+    "rich_text_FrfTAE": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_QdyDwx": {
+          "type": "subheading",
+          "settings": {
+            "text": "Contact Us"
+          }
+        },
+        "heading_fRfkCp": {
+          "type": "heading",
+          "settings": {
+            "text": "Do you have any questions?",
+            "heading_tag": "h2",
+            "text_color": "",
+            "gradient": ""
+          }
+        },
+        "divider_wgwnEH": {
+          "type": "divider",
+          "settings": {
+          }
+        },
+        "richtext_MWyUhk": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Our S'well Customer Service department strives to make sure that all of your needs and questions are met with the friendliest and highest caliber of service possible. Please contact us with any questions or comments you have and we'll be happy to assist you.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_QdyDwx",
+        "heading_fRfkCp",
+        "divider_wgwnEH",
+        "richtext_MWyUhk"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "start",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "text_with_icons_K46LxX": {
+      "type": "text-with-icons",
+      "blocks": {
+        "item_BBcAXC": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-envelope",
+            "mobile_icon_width": 24,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#ffffff",
+            "icon_color": "",
+            "title": "Email",
+            "content": "<p><a href=\"mailto:info@swell.com\" target=\"_blank\" title=\"mailto:info@swell.com\">info@swell.com<\/a><\/p>"
+          }
+        },
+        "item_WQ9ei9": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-smart-watch",
+            "mobile_icon_width": 24,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#ffffff",
+            "icon_color": "",
+            "title": "Customer Service Hours:",
+            "content": "<p>Monday - Friday,<br\/>9am - 5pm EST<\/p>"
+          }
+        },
+        "item_T8V4rx": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "mobile_icon_width": 24,
+            "icon_width": 32,
+            "icon_background_type": "circle",
+            "icon_background": "#ffffff",
+            "icon_color": "",
+            "title": "Phone:",
+            "content": "<p>1-877-801-6143<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_BBcAXC",
+        "item_WQ9ei9",
+        "item_T8V4rx"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "title": "",
+        "heading_tag": "h6",
+        "text_alignment": "center",
+        "icon_spacing": "medium",
+        "background": "#f5f5f5",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "rich_text_ykPkBM": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_jGhfrk": {
+          "type": "heading",
+          "settings": {
+            "text": "For Our Wholesale Clients",
+            "heading_tag": "h1",
+            "text_color": "",
+            "gradient": ""
+          }
+        },
+        "divider_H3MAQD": {
+          "type": "divider",
+          "settings": {
+          }
+        },
+        "richtext_bkMPH3": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>While we are no longer operating the B2B portal, please rest assured that we value your business and are here to support you in every way we can! We invite you to continue to order S'well through our page on <a href=\"https:\/\/swell.faire.com\/user\/sign-up?signUp=direct\" target=\"_blank\">Faire<\/a>.<\/p><p>If you are unfamiliar with Faire, they are our online partner that makes ordering S'well more seamless and rewarding than ever before.<\/p><p>As part of placing S'well orders through Faire, you'll receive a handful of added benefits, including:<\/p><ul><li>A lower minimum order quantity of $250 on your first purchase<\/li><li>No minimum order quantity on replenishment orders<\/li><li>Net 60 payment terms on all orders<br\/>Additionally, if you are new to Faire, you will also receive 1 full year of free shipping plus $100 off our products.<\/li><\/ul><p>Should you have any questions please do not hesitate to reach out to me at <a href=\"mailto:matthew.kall@lifetimebrands.com\">matthew.kall@lifetimebrands.com<\/a>.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_jGhfrk",
+        "divider_H3MAQD",
+        "richtext_bkMPH3"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "medium",
+        "text_position": "start",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "rich_text_CFJmi3": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_J6a6Dc": {
+          "type": "heading",
+          "settings": {
+            "text": "Lifetime Brands",
+            "heading_tag": "h4",
+            "text_color": "",
+            "gradient": ""
+          }
+        },
+        "richtext_7x6MVr": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>For more information about our parent company Lifetime Brands, including investor relations, contact them at 516-683-6000 or go to <a href=\"http:\/\/www.lifetimebrands.com\/\">www.LifetimeBrands.com<\/a>.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_J6a6Dc",
+        "richtext_7x6MVr"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "center",
+        "background": "#f5f5f5",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact",
+    "rich_text_FrfTAE",
+    "text_with_icons_K46LxX",
+    "rich_text_ykPkBM",
+    "rich_text_CFJmi3"
+  ]
+}

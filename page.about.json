@@ -1,0 +1,269 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "120ch"
+      }
+    },
+    "image_with_text_overlay_z4CRn8": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_WGDtyn": {
+          "type": "heading",
+          "settings": {
+            "text": "Be A Part of a Beautiful Solution",
+            "heading_tag": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WGDtyn"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": true,
+        "enable_parallax": true,
+        "image_size": "auto",
+        "image": "shopify:\/\/shop_images\/Banner-About_Us.jpg",
+        "mobile_text_position": "place-self-end-start text-start",
+        "desktop_text_position": "sm:place-self-end-start sm:text-start",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_yUp9Lk": {
+      "type": "rich-text",
+      "blocks": {
+        "subheading_Q7NqAq": {
+          "type": "subheading",
+          "settings": {
+            "text": "S'WELL"
+          }
+        },
+        "heading_9XVcHX": {
+          "type": "heading",
+          "settings": {
+            "text": "Our Story",
+            "heading_tag": "h1",
+            "text_color": "",
+            "gradient": ""
+          }
+        },
+        "divider_UmgY7q": {
+          "type": "divider",
+          "settings": {
+          }
+        },
+        "richtext_6kQhir": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>We believe that something as simple as buying a beautiful reusable bottle or bowl can make a difference. Every S’well purchased counts towards displacing millions of plastic bottles and also helps us pledge millions of dollars to organizations that help communities around the world.<\/p><p>At S’well, we hope to be a spark for change — the inspiration to live a little more sustainably in an unsustainable world.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_Q7NqAq",
+        "heading_9XVcHX",
+        "divider_UmgY7q",
+        "richtext_6kQhir"
+      ],
+      "settings": {
+        "full_width": false,
+        "content_width": "small",
+        "text_position": "start",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "media_with_text_fCjwYd": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_C64YkV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/50.50-Original_Bottle.jpg",
+            "media_width": 35,
+            "media_position": "end",
+            "text_position": "place-self-center-start text-start",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "The Original",
+            "content": "<p>S’well started with the iconic 17-ounce bottle. A triple-insulated trophy of industrial design that keeps cold cold for 36 hours and hot hot for 18. We then expanded beyond bottles and hydration into food, barware and accessories, in different colors, prints, patterns and textures. All created to give you more ways to use less. All designed to keep the things you love hotter or colder for longer.<\/p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#c6e4f1",
+            "background_gradient": "",
+            "text_color": "rgba(0,0,0,0)",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_C64YkV"
+      ],
+      "settings": {
+        "full_width": true,
+        "spacing": "none"
+      }
+    },
+    "text_with_icons_nbGFtE": {
+      "type": "text-with-icons",
+      "blocks": {
+        "item_VtWiT9": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-coupon",
+            "custom_icon": "shopify:\/\/shop_images\/Icon-Performance_Temp-W.png",
+            "mobile_icon_width": 24,
+            "icon_width": 48,
+            "icon_background_type": "circle",
+            "icon_background": "#262626",
+            "icon_color": "",
+            "title": "Therma-S'well® Technology",
+            "content": "<p>Keeps food and drinks hotter or colder, for longer.<\/p>"
+          }
+        },
+        "item_JNr4PQ": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-coupon",
+            "custom_icon": "shopify:\/\/shop_images\/Icon-Performance_No_Sweat-W.png",
+            "mobile_icon_width": 24,
+            "icon_width": 48,
+            "icon_background_type": "circle",
+            "icon_background": "#262626",
+            "icon_color": "",
+            "title": "No Sweat",
+            "content": "<p>Condensation-free exterior.<\/p>"
+          }
+        },
+        "item_7FQmxt": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-coupon",
+            "custom_icon": "shopify:\/\/shop_images\/Icon-Performance_Triple_Wall-W.png",
+            "mobile_icon_width": 24,
+            "icon_width": 48,
+            "icon_background_type": "circle",
+            "icon_background": "#262626",
+            "icon_color": "",
+            "title": "Triple-Layered",
+            "content": "<p>Vacuum-Insulated, high-grade 18\/8 stainless steel.<\/p>"
+          }
+        },
+        "item_FHJCgd": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-coupon",
+            "custom_icon": "shopify:\/\/shop_images\/Icon-Performance_Eco-W.png",
+            "mobile_icon_width": 24,
+            "icon_width": 48,
+            "icon_background_type": "circle",
+            "icon_background": "#262626",
+            "icon_color": "",
+            "title": "Eco-Friendly",
+            "content": "<p>BPA\/BPS-free and reusable.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_VtWiT9",
+        "item_JNr4PQ",
+        "item_7FQmxt",
+        "item_FHJCgd"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "title": "",
+        "heading_tag": "h5",
+        "text_alignment": "center",
+        "icon_spacing": "medium",
+        "background": "#000000",
+        "background_gradient": "",
+        "text_color": "#ffffff"
+      }
+    },
+    "scrolling_text_ABKHzy": {
+      "type": "scrolling-text",
+      "disabled": true,
+      "settings": {
+        "full_width": true,
+        "text": "A Global Movement in Designing More Ways to Use Less",
+        "text_size": "large",
+        "text_style": "fill",
+        "scrolling_mode": "auto",
+        "scrolling_speed": 10,
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "text_gradient": ""
+      }
+    },
+    "image_with_text_overlay_APCrUV": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_f6wTnL": {
+          "type": "heading",
+          "settings": {
+            "text": "Find Your S'well",
+            "heading_tag": "h1"
+          }
+        },
+        "button_pTqQHb": {
+          "type": "button",
+          "settings": {
+            "style": "fill",
+            "size": "lg",
+            "text": "Shop Now",
+            "url": "shopify:\/\/collections\/all",
+            "background": "#ffffff",
+            "text_color": "#262626"
+          }
+        }
+      },
+      "block_order": [
+        "heading_f6wTnL",
+        "button_pTqQHb"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify:\/\/shop_images\/Banner-About-Us-Find-Your-Swell-D.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Banner-About-Us-Find-Your-Swell-M_c9a0e917-daf0-4a0f-9552-1f66ae89e201.png",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_z4CRn8",
+    "rich_text_yUp9Lk",
+    "media_with_text_fCjwYd",
+    "text_with_icons_nbGFtE",
+    "scrolling_text_ABKHzy",
+    "image_with_text_overlay_APCrUV"
+  ]
+}

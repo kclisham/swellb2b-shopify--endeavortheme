@@ -1,0 +1,144 @@
+<!-- Google Tag Manager -->
+<script>
+    window.dataLayer = window.dataLayer || []; 
+    dataLayer.push({
+        'event': 'bva_gtm_init',
+        'template': {
+          'active': {{ template | json }},
+          'name': {{ template.name | json }},
+          'directory': {{ template.directory | json }},
+        },
+        {% if checkout %}
+        'localization': {
+            // 'country': {{ checkout.country | json }}, // not working
+            'currency': {{ checkout.currency | json }},
+            // 'language': {{ checkout.locale | json }} // not working 
+          },
+        {% else %}
+        'localization': {
+            'country': {{ localization.country.iso_code | json }},
+            'currency': {{ localization.country.currency.iso_code | json }},
+            'language': {{ localization.language.iso_code | json }}
+          },
+        {% endif %}
+        {% if product %}
+        'product_available': {{ product.available }},
+        {% endif %}
+        {% if customer %}
+        customer: {
+          'email': {{ customer.email | json }},
+          'emailHashed': {% if customer.email %}'{{customer.email | sha256}}'{% else %}null{% endif %},
+          'phone': {{ customer.phone | json }},
+          'phoneHashed': {% if customer.phone %}'{{customer.phone | sha256}}'{% else %}null{% endif %},
+          'id': '{{ customer.id | downcase | json }}',
+          'acceptsMarketing': {{ customer.accepts_marketing }},
+          'defaultAddress': {{ customer.default_address | json }},
+          'defaultAddressHashed': {
+            'zip': {% if customer.default_address.zip %}'{{ customer.default_address.zip | sha256}}'{% else %}null{% endif %},
+            'city': {% if customer.default_address.city %}'{{ customer.default_address.city | sha256}}'{% else %}null{% endif %},
+            'province': {% if customer.default_address.province %}'{{ customer.default_address.province | sha256}}'{% else %}null{% endif %},
+            'country': {% if customer.default_address.country %}'{{ customer.default_address.country | sha256}}'{% else %}null{% endif %}
+          },
+          'hasAccount': {{ customer.has_account | json}},
+          'firstName': {{ customer.first_name | json}},
+          'firstNameHashed': {% if customer.first_name %}'{{customer.first_name | sha256}}'{% else %}null{% endif %},
+          'lastName': {{ customer.last_name | json}},
+          'lastNameHashed': {% if customer.last_name %}'{{customer.last_name | sha256}}'{% else %}null{% endif %},
+          'ordersCount': {{ customer.orders_count | json}},
+          'totalSpent': {{ customer.total_spent | divided_by: 100.00 }},
+          'tags': {{ customer.tags | json}},
+        },
+        {% endif %}
+        {% if checkout %}
+        'checkoutId': '{{checkout.id}}',
+        'customer': {
+          'id': '{{ checkout.customer.id | downcase | json }}',
+          'acceptsMarketing': {{ checkout.customer.accepts_marketing | json}},
+          'hasAccount': {{ checkout.customer.has_account | json}},
+          'ordersCount': {{ checkout.customer.orders_count | json}},
+          'totalSpent': {{ checkout.customer.total_spent | json}},
+          'tags': {{ checkout.customer.tags | json}},
+        },
+        'customerCheckout': {
+          'email': {{ checkout.email | json }},
+          'emailHashed': {% if checkout.email %}'{{ checkout.email | sha256 }}'{% else %} null {% endif %},
+          'acceptsMarketing': {{ checkout.buyer_accepts_marketing | json}},
+          'billingAddress': {{ checkout.billing_address | json }},
+          'shippingAddress': {{ checkout.shipping_address | json }},
+          'billingAddressHash': {
+            'name': {% if billing_address.name %}'{{ billing_address.name | sha256}}'{% else %}null{% endif %},
+            'firstName': {% if billing_address.first_name %}'{{ billing_address.first_name | sha256}}'{% else %}null{% endif %},
+            'lastName': {% if billing_address.last_name %}'{{ billing_address.last_name | sha256}}'{% else %}null{% endif %},
+            'phone': {% if billing_address.phone %}'{{ billing_address.phone | sha256}}'{% else %}null{% endif %},
+            'zip': {% if billing_address.zip %}'{{ billing_address.zip | sha256}}'{% else %}null{% endif %},
+            'city': {% if billing_address.city %}'{{ billing_address.city | sha256}}'{% else %}null{% endif %},
+            'province': {% if billing_address.province %}'{{ billing_address.province | sha256}}'{% else %}null{% endif %},
+            'country': {% if billing_address.country %}'{{ billing_address.country | sha256}}'{% else %}null{% endif %} 
+          },
+          'shippingAddressHash': {
+            'name': {% if shipping_address.name %}'{{ shipping_address.name | sha256}}'{% else %}null{% endif %},
+            'firstName': {% if shipping_address.first_name %}'{{ shipping_address.first_name | sha256}}'{% else %}null{% endif %},
+            'lastName': {% if shipping_address.last_name %}'{{ shipping_address.last_name | sha256}}'{% else %}null{% endif %},
+            'phone': {% if shipping_address.phone %}'{{ shipping_address.phone | sha256}}'{% else %}null{% endif %},
+            'zip': {% if shipping_address.zip %}'{{ shipping_address.zip | sha256}}'{% else %}null{% endif %},
+            'city': {% if shipping_address.city %}'{{ shipping_address.city | sha256}}'{% else %}null{% endif %},
+            'province': {% if shipping_address.province %}'{{ shipping_address.province | sha256}}'{% else %}null{% endif %},
+            'country': {% if shipping_address.country %}'{{ shipping_address.country | sha256}}'{% else %}null{% endif %}
+          }
+        },
+        {% endif %}
+    
+        // physical store location? 
+        'location': {{ location | json }},     
+    });
+</script>
+<!-- GTM ID added via Theme Settings -->
+<script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','{{- settings.datalayer_gtm_id -}}');
+</script>
+<!-- End Google Tag Manager -->
+
+{% if template == 'cart' %}
+  <script>
+      dataLayer.push({
+          'event': 'bva_view_cart',
+          'ecommerce': {
+            currency: "{{ cart.currency.iso_code }}",
+            value: {{ cart.total_price | divided_by: 100.00 }},
+            items: [
+            {% for line_item in cart.items %}
+              {
+                item_id: '{{ line_item.product.selected_or_first_available_variant.id }}',
+                shopify_product_id: '{{ line_item.product_id }}',
+                shopify_variant_id: '{{ line_item.product.selected_or_first_available_variant.id | json }}',
+                shopify_sku: '{{ line_item.product.selected_or_first_available_variant.sku }}',
+                shopify_handle: '{{ line_item.product.handle }}',
+                item_name: '{{ line_item.product.title }}',
+                affiliation: '{{ shop.name }}',
+                currency: {{ localization.country.currency.iso_code | json }},
+                item_brand: '{{ line_item.product.vendor }}',
+                item_category: '{{ line_item.product.type }}',
+                item_variant: '{{ line_item.product.selected_or_first_available_variant.title }}',
+                {% unless line_item.product.has_only_default_variant %}
+                  {% for option in line_item.options_with_values %}
+                    '{{ option.name | downcase }}': '{{ option.value }}',
+                  {% endfor %}
+                {% endunless %}
+                price: {{ line_item.product.price | divided_by: 100.00 }},
+                quantity: {{ line_item.quantity }},
+                {% for discount_allocation in line_item.discount_allocations %}
+                    {% if discount_allocation.discount_application.type == 'discount_code' %}
+                coupon: {{ discount_allocation.discount_application.title | json }} 
+                    {% endif %}
+                  {% endfor %}
+              }{% unless forloop.last %},{% endunless %}
+            {% endfor %}
+            ]
+          }
+      });
+  </script>
+{% endif %}

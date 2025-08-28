@@ -1,0 +1,618 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "main": {
+      "type": "main-list-collections",
+      "disabled": true,
+      "settings": {
+        "collections": [
+
+        ],
+        "collections_per_row_mobile": "1",
+        "collections_per_row": 5,
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "image_with_text_overlay_9gk3HQ": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "subheading_T968pm": {
+          "type": "subheading",
+          "settings": {
+            "text": "Subheading"
+          }
+        },
+        "heading_crVrT3": {
+          "type": "heading",
+          "settings": {
+            "text": "Image with text overlay",
+            "heading_tag": "h1"
+          }
+        },
+        "richtext_kWqY3i": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_T968pm",
+        "heading_crVrT3",
+        "richtext_kWqY3i"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "sm",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "collection_list_E4jzfK": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_Ezq8iz": {
+          "type": "collection",
+          "settings": {
+            "collection": "black-marble",
+            "subheading": "Sophisticated, sleek, timeless.",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_Jjqmp4": {
+          "type": "collection",
+          "settings": {
+            "collection": "botanical-brights",
+            "subheading": "Vibrant, natural, enchanting.",
+            "title": "Botannical",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_XERM6P": {
+          "type": "collection",
+          "settings": {
+            "collection": "calacatta-gold",
+            "subheading": "Luxurious, elegant, radiant.",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_bnHUtR": {
+          "type": "collection",
+          "settings": {
+            "collection": "azurite-marble",
+            "subheading": "Striking, deep, mesmerizing.",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_TAmYAr": {
+          "type": "collection",
+          "settings": {
+            "collection": "azurite",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_YRMymW": {
+          "type": "collection",
+          "settings": {
+            "collection": "elements",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_RnzXRY": {
+          "type": "collection",
+          "settings": {
+            "collection": "teakwood",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_BVV7CM": {
+          "type": "collection",
+          "settings": {
+            "collection": "geode-rose",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_jUGEqM": {
+          "type": "collection",
+          "settings": {
+            "collection": "lavender-swirl",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_yCp6HE": {
+          "type": "collection",
+          "settings": {
+            "collection": "moonstone",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_3LYn96": {
+          "type": "collection",
+          "settings": {
+            "collection": "onyx",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_b9Kjcc": {
+          "type": "collection",
+          "settings": {
+            "collection": "mixed-metallics",
+            "subheading": "",
+            "title": "Metallics",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 18
+          }
+        }
+      },
+      "block_order": [
+        "collection_Ezq8iz",
+        "collection_Jjqmp4",
+        "collection_XERM6P",
+        "collection_bnHUtR",
+        "collection_TAmYAr",
+        "collection_YRMymW",
+        "collection_RnzXRY",
+        "collection_BVV7CM",
+        "collection_jUGEqM",
+        "collection_yCp6HE",
+        "collection_3LYn96",
+        "collection_b9Kjcc"
+      ],
+      "settings": {
+        "full_width": false,
+        "stack_collections": true,
+        "collections_per_row": 4,
+        "show_progress_bar": false,
+        "subheading": "",
+        "title": "Patterns",
+        "content": "<p>Discover the essence of modern style with our captivating color patterns and textures. Our carefully curated palette blends vibrant hues with understated elegance, creating a visual feast that resonates with every visitor. Feel the difference with our diverse textures, from sleek and smooth to luxuriously tactile, each designed to add depth and character to your experience. <\/p>",
+        "link_url": "",
+        "link_text": "View all",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "#1a1a1a",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    },
+    "collection_list_FDrh9X": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_8QXkLH": {
+          "type": "collection",
+          "settings": {
+            "collection": "original-bottles",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_3iw3FE": {
+          "type": "collection",
+          "settings": {
+            "collection": "mugs-and-tumblers",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_yYBqnb": {
+          "type": "collection",
+          "settings": {
+            "collection": "tumbler-with-straw",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_HEnEkH": {
+          "type": "collection",
+          "settings": {
+            "collection": "drink-accessories",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_DX8X7M": {
+          "type": "collection",
+          "settings": {
+            "collection": "travelers",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_KAmzBW": {
+          "type": "collection",
+          "settings": {
+            "collection": "tumblers",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_nyRcFW": {
+          "type": "collection",
+          "settings": {
+            "collection": "explorer",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_RxJrjA": {
+          "type": "collection",
+          "settings": {
+            "collection": "roamers",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_8QXkLH",
+        "collection_3iw3FE",
+        "collection_yYBqnb",
+        "collection_HEnEkH",
+        "collection_DX8X7M",
+        "collection_KAmzBW",
+        "collection_nyRcFW",
+        "collection_RxJrjA"
+      ],
+      "settings": {
+        "full_width": false,
+        "stack_collections": true,
+        "collections_per_row": 4,
+        "show_progress_bar": true,
+        "subheading": "",
+        "title": "Drink",
+        "content": "<p>Quench your thirst for style with our drinkware collection. Every sip is an indulgence in design, where functionality meets flair in our range of drinkware. From sleek water bottles to elegant tumblers, each piece is crafted to captivate your senses and complement your lifestyle. Embrace the fusion of exceptional quality and innovative design, and elevate your drinking experience to a new level of sophistication<\/p>",
+        "link_url": "",
+        "link_text": "",
+        "background": "#ffffff",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    },
+    "collection_list_dFyB6t": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_dynkCU": {
+          "type": "collection",
+          "settings": {
+            "collection": "swell-eats",
+            "subheading": "",
+            "title": "Eats",
+            "url": "shopify:\/\/collections\/swell-eats",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_8mNbEj": {
+          "type": "collection",
+          "settings": {
+            "collection": "salad-bowl-kits",
+            "subheading": "",
+            "title": "",
+            "url": "shopify:\/\/collections\/salad-bowl-kits",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_nnfrha": {
+          "type": "collection",
+          "settings": {
+            "collection": "prep-bowls",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_U4zkNP": {
+          "type": "collection",
+          "settings": {
+            "collection": "bowls-and-containers",
+            "subheading": "",
+            "title": "Bowl Sets",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_BFwj8L": {
+          "type": "collection",
+          "settings": {
+            "collection": "ice-cream-pint-cooler",
+            "subheading": "",
+            "title": "Chill",
+            "url": "",
+            "heading_tag": "h3",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_dynkCU",
+        "collection_8mNbEj",
+        "collection_nnfrha",
+        "collection_U4zkNP",
+        "collection_BFwj8L"
+      ],
+      "settings": {
+        "full_width": false,
+        "stack_collections": true,
+        "collections_per_row": 5,
+        "show_progress_bar": false,
+        "subheading": "",
+        "title": "Eat",
+        "content": "<p>Experience the fusion of style and utility with our \"Eat\" collection at Swell.com, showcasing an exquisite selection of insulated containers, containers, and salad bowls. Our insulated containers keep your meals at the perfect temperature, marrying function with sleek design.<\/p>",
+        "link_url": "",
+        "link_text": "View all",
+        "background": "#ffffff",
+        "background_gradient": "",
+        "text_color": "#1a1a1a",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    },
+    "collection_list_XkUang": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_M4BCMQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "barware",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h2",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_cxk7YM": {
+          "type": "collection",
+          "settings": {
+            "collection": "pet",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h2",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_4UmjeJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel",
+            "subheading": "",
+            "title": "",
+            "url": "",
+            "heading_tag": "h2",
+            "text_position": "place-self-center text-center",
+            "text_color": "#ffffff",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_M4BCMQ",
+        "collection_cxk7YM",
+        "collection_4UmjeJ"
+      ],
+      "settings": {
+        "full_width": false,
+        "stack_collections": true,
+        "collections_per_row": 3,
+        "show_progress_bar": false,
+        "subheading": "",
+        "title": "Live",
+        "content": "",
+        "link_url": "",
+        "link_text": "View all",
+        "background": "#ffffff",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": ""
+      }
+    },
+    "featured_collection_fmgmeF": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "",
+        "products": [
+          "explorer-24oz",
+          "explorer-32oz",
+          "explorer-40oz",
+          "original-bottle-17oz-sale"
+        ],
+        "full_width": true,
+        "stack_products": true,
+        "show_progress_bar": true,
+        "products_count": 4,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 4,
+        "subheading": "",
+        "title": "Best Sellers",
+        "content": "",
+        "link_url": "",
+        "link_text": "View all",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "product_card_background": "",
+        "product_card_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_9gk3HQ",
+    "collection_list_E4jzfK",
+    "collection_list_FDrh9X",
+    "collection_list_dFyB6t",
+    "collection_list_XkUang",
+    "featured_collection_fmgmeF"
+  ]
+}

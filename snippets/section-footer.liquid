@@ -1,0 +1,7 @@
+{%- unless button == blank -%}
+  <div class="section-footer {% unless show_always %} element--hide-on-desk {% endunless %}">
+    <div class="section-footer__actions">
+      {%- render 'button', content: button_label, href: link, size: 'xl', background: section.settings.button_background, text_color: section.settings.button_text_color -%}
+    </div>
+  </div>
+{%- endunless -%}

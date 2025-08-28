@@ -1,0 +1,395 @@
+{
+  "sections": {
+    "image_with_text_overlay_b6GCpj": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "heading_pL68id": {
+          "type": "heading",
+          "settings": {
+            "text": "Help",
+            "heading_tag": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_pL68id"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify:\/\/shop_images\/Banner_Default-D.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Banner_Default-M.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#1a1a1a",
+        "overlay_color": "#ffffff",
+        "overlay_opacity": 50
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "80ch"
+      }
+    },
+    "faq_RwBeMW": {
+      "type": "faq",
+      "blocks": {
+        "item_rAnxky": {
+          "type": "item",
+          "settings": {
+            "title": "What are S'well products made of?",
+            "content": "<p>S’well products are made of high-quality, 18\/8 food-grade stainless steel. This material is highly resistant to rust and does not need a liner. S’well products are certified to meet all regulatory requirements by an independent and accredited testing facility. In addition, we are compliant with California Prop 65 regulations and Title 21 of the FDA Code of Federal Regulations. Your S’well is BPA-free, and provides a sustainable, eco-friendly alternative to single-use plastic water bottles.<\/p>"
+          }
+        },
+        "item_VGHgVY": {
+          "type": "item",
+          "settings": {
+            "title": "How does my S'well product work?",
+            "content": "<p>Thanks to our Therma-S'well® Technology and triple-layered insulation, which includes a copper layer, S'well products are able to keep any liquid hot or cold for long stretches, while maintaining a condensation-free exterior. S'well Bottles, Travelers, and Roamers will keep your beverages colder or hotter, longer than all the rest. S'well Barware & Tumblers' interiors keep beverages cold or hot for extended periods of time. They do not hold the same thermal claims as other S'well Drink Products as they are open containers and not fully sealed.<\/p><p>Please note, S'well product claims are based on tests using water. Other beverages may have varying results. Please see our Care section for the full scoop on how to use your S’well product safely and effectively!<\/p>"
+          }
+        },
+        "item_8i9rRt": {
+          "type": "item",
+          "settings": {
+            "title": "Can I use my S'well products to store drinks and keep them fresh?",
+            "content": "<p>You can contact us through our contact page! We will be happy to assist you.<\/p>"
+          }
+        },
+        "item_r3rPDG": {
+          "type": "item",
+          "settings": {
+            "title": "Can I fly with my S'well",
+            "content": "<p>Your S’well is airport security friendly, as long as you remember to empty out what’s inside first. Bon voyage!<\/p>"
+          }
+        },
+        "item_6jgqbC": {
+          "type": "item",
+          "settings": {
+            "title": "Will my S'well product sweat?",
+            "content": "<p>No way! Thanks to S’well’s triple-walled insulation, which includes a copper layer, the outside of your S’well will stay completely condensation-free.<\/p>"
+          }
+        },
+        "item_aQVTwH": {
+          "type": "item",
+          "settings": {
+            "title": "Where are S'well products manufactured?",
+            "content": "<p>Our bottles and beverage containers are thoughtfully designed in New York City and responsibly made in China.<\/p>"
+          }
+        },
+        "item_jnp4PU": {
+          "type": "item",
+          "settings": {
+            "title": "How will my S'well be packaged?",
+            "content": "<p>As S'well evolves, we continue to find new ways to lessen our environmental footprint. In fact, we launched S'ip by S'well with minimal cardboard packaging and we’ve recently updated (and downsized) our S'well packaging to a slim belly band made of paper that has been harvested in a responsible manner. These discreet belly bands contain all the information you'll need about your new product, including care and caution instructions. The band is secured around your S’well with a few glue dots; it should come off with ease. If any residue remains on the product, a little rubbing alcohol (91%) will help it come off without damaging the paint on your bottle. Anything stronger than that may compromise the finish.<\/p><p>Be assured that we have taken the necessary steps to ensure that our products are properly protected during shipping and that we will continue to uphold our standards of excellence with this packaging change.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_rAnxky",
+        "item_VGHgVY",
+        "item_8i9rRt",
+        "item_r3rPDG",
+        "item_6jgqbC",
+        "item_aQVTwH",
+        "item_jnp4PU"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "",
+        "content": "<h3>General<\/h3>",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    },
+    "faq_JGWd9d": {
+      "type": "faq",
+      "blocks": {
+        "item_ETPwkz": {
+          "type": "item",
+          "settings": {
+            "title": "What can I use my S'well product for?",
+            "content": "<p>Each S’well product is a born multi-tasker—it’s really up to you how you want to integrate it into your lifestyle.<\/p><p>Looking for inspiration? Below we’ve outlined some of the important features of each of our products and a few of our favorite ways to use them.<\/p><p>The Original Bottle: Our classic S’well bottle is coveted for a reason: it combines beautiful design with superb quality, and can be used around the clock for all your hydration needs. We love using it for everything from ice water to white wine to green juice. It’ll keep your beverage cold for up to 36 hours and hot for up to 18, and maintain a condensation-free exterior so you’ll never have to worry about it sweating in your bag or making water rings on your desk.<\/p><p>The Traveler: Consider the Traveler your go-anywhere go-to. Ergonomically designed to fit comfortably in your hand, this new wide mouth shape is optimal for coffee or smoothies on your morning commute, or for hydrating during hikes or workouts. Triple-walled insulation keeps beverages cold for up to 36 hours and hot for up to 15.<\/p><p>The Tumbler: Calling all entertainers: the Tumbler is about to be your new best friend for all your indoor and outdoor festivities. Available in two sizes (10oz and 18oz), the Tumbler keeps drinks hot or cold with a condensation-free grip, making it perfect for serving up small batch cocktails at home or sharing a bottle of rosé on the beach. It’s also great for keeping water cold through the night on your bedside table, or throughout the workday at your desk. Heading out? Our insulated stainless steel Tumbler Lid instantly transforms the Tumbler into the ultimate to-go cup. The lid pops on with ease and is straw-friendly.<\/p><p>The Roamer: Meet your new, on-the-go pitcher: the ready-for-anything Roamer. In 40oz and 64oz sizes, it’s ideal for sharing beverages with your whole crew. It will keep you hydrated on all your big adventures—think long hikes, road trips and camping excursions—and keep carbonated beverages (like beer) fresh and bubbly at tailgate parties or trips to the brewery.The 40oz Roamer keeps beverages cold for up to 48 hours and hot for up to 16, and maintains a condensation-free exterior. Its ergonomic handle and base ledge make for easy carrying and pouring. The handle of S’well Roamers is made of Tritan, which is BPA-free, and is not intended for removal.<\/p><p>How do you use your S’well? Tag @swellbottle and #swellbottle for a chance to be featured on our social media accounts!<\/p><p>Please see our Care & Caution section for the full scoop on how to use your S’well product safely and effectively!<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_ETPwkz"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "",
+        "content": "<h3>Product<\/h3><p><\/p>",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    },
+    "faq_8mbatH": {
+      "type": "faq",
+      "blocks": {
+        "item_tAhLV6": {
+          "type": "item",
+          "settings": {
+            "title": "Can I put my S'well products in the refrigerator, freezer or microwave?",
+            "content": "<p>We do not recommend putting your S’well in the refrigerator, freezer or microwave, as it can damage the bottle and its vacuum seal. But not to worry—you probably won’t have to warm or cool your beverage. Thanks to S’well’s genius, triple-layer technology, your drink should stay cold for up to 36 hours and hot for up to 18. (This pertains to our lidded products, such as our Original Bottle, Traveler and Roamer.)<\/p>"
+          }
+        },
+        "item_ecUBXi": {
+          "type": "item",
+          "settings": {
+            "title": "How do I clean my S'well?",
+            "content": "<p>S'well products should be cleaned regularly—we recommend washing your bottle with warm water and soap after every use and drying and storing it with the top off. Our <a href=\"\/products\/brush\" title=\"Brush\">S’well Bottle Brush<\/a> is a great tool to ensure your bottle stays thoroughly clean. Avoid submerging your bottle and cap in water for long periods of time as this will interfere with the vacuum seal.<\/p><p>S'well bottles are NOT dishwasher safe! Running a S’well through the dishwasher can cause paint to chip and the vacuum seal to become ineffective. After washing your S'well, we recommend that you dry your beverage container by airing it out upside down and storing it with the lid off. This will help keep your S’well looking and smelling fresh.<\/p>"
+          }
+        },
+        "item_4rcx4Q": {
+          "type": "item",
+          "settings": {
+            "title": "What should I be aware of while using and taking care of my S'well bottle?",
+            "content": "<p>S’well products should only be used for their intended purposes. Do not place your S’well in the microwave. Do not place your S’well in the freezer. Do not overfill; hot liquids can burn user. To prevent spills and leaks, the lid needs to be properly and fully tightened to ensure airtight seal. S’well products are not intended for the long-term storage of liquids. Alcohol, some juices, and dairy-based beverages can spoil and may cause excessive pressure buildup in your bottle, which can lead to lid failure and injury.<\/p><p>If you are using your S’well to enjoy a fizzy soda, some bubbly, or another carbonated beverage, please use caution when opening. The airtight seal maintains the pressure required for all those bubbles. However, we don’t want you to spray some champagne on your favorite jacket or have the cap get away from you. If using with carbonated beverages, never point the bottle at anyone when opening.<\/p><p>S’well Tumblers, even paired with our lid, are not enclosed and may spill if not handled with care. Hot beverages can cause serious injury if spilled on user, so remember to exercise caution when using this product. Misuse of the S’well Roamer and its handle may result in injury, as well as cause premature wear and tear of the beverage container. Misuse of the Swing Cap and its handle may result in injury, as well as cause premature wear and tear of the bottle.<\/p>"
+          }
+        },
+        "item_qNg8HJ": {
+          "type": "item",
+          "settings": {
+            "title": "What should I be aware of while using my S'well Cleaning Tablets?",
+            "content": "<p>Do not mix with other chemicals. Do not swallow. Do not get in eyes. KEEP OUT OF REACH OF CHILDREN AND PETS.<\/p><p>FIRST AID TREATMENT: If swallowed, call a Poison Control Center or doctor immediately. Do not induce vomiting. If in eyes, rinse with water for 15 minutes.<\/p><p>Contains: protease enzyme, oxygen-based bleaching agent 15-30%, anionic surfactants &lt;5%. For more ingredient information, please visit urnex.com\/sds or call 800-222-2826.<\/p>"
+          }
+        },
+        "item_79BU7m": {
+          "type": "item",
+          "settings": {
+            "title": "Extended Care Instructions",
+            "content": "<p>Do not use abrasive cleaners or scrubbing agents since doing so may dull the finish of your S’well Eats™ and S’nack by S'well™. Never use bleach or cleaners containing chlorine. S’well Eats™ and S’nack by S'well™ are made of stainless steel, which should not retain flavor or odors, but if you've already given your product a thorough clean (with warm soapy water and air drying with the lid removed, as suggested) you may try mixing a solution of 1\/4 cup vinegar and 3\/4 tablespoon of baking soda; let bowl or container soak in solution overnight; rinse thoroughly and air dry. If the interior of your S’well Eats™ or S’nack by S'well™ becomes stained, you can try mixing a solution of warm water and two tablespoons of baking soda; let solution soak inside product for one hour; rinse thoroughly and air dry. To remove stubborn stains, let solution soak inside your S’well Eats™ or S’nack by S'well™ overnight. Never use bleach or cleaners containing chlorine. Sometimes the gasket, which is located inside the lid of both S’well Eats™ or S’nack by S'well™, needs cleaning. The gasket is dishwasher safe, but placing it within a dishwasher basket is recommended. Alternatively, you may mix your own cleaning solution of 1\/4 cup vinegar and 3\/4 tablespoon of baking soda; let gasket soak in solution overnight; rinse thoroughly and air dry. Avoid submerging your S’well Eats™ and S’nack by S'well™ products in water for long periods of time as this may interfere with the vacuum seal. For any further questions or concerns about cleaning our food items, please email swellhelp@lifetimebrands.com.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_tAhLV6",
+        "item_ecUBXi",
+        "item_4rcx4Q",
+        "item_qNg8HJ",
+        "item_79BU7m"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "",
+        "content": "<h3>Care<\/h3><p><\/p>",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    },
+    "faq_tdAzQD": {
+      "type": "faq",
+      "blocks": {
+        "item_nqJrjq": {
+          "type": "item",
+          "settings": {
+            "title": "What forms of payment does S'well accept on www.swell.com?",
+            "content": "<p>S'well accepts most major credit cards, including: Visa, American Express, Mastercard and Discover. S'well also accepts payments from Paypal, Afterpay, and Shop Pay.<\/p>"
+          }
+        },
+        "item_nMAKnf": {
+          "type": "item",
+          "settings": {
+            "title": "How can I use my gift card?",
+            "content": "<p>We are temporarily unable to redeem S'well gift cards for online purchases. If you would like to redeem your S'well gift card please call us at 877-801-6143 and we will be happy to assist.<\/p>"
+          }
+        },
+        "item_Rp6hdH": {
+          "type": "item",
+          "settings": {
+            "title": "My order is not going through, what should I do?",
+            "content": "<p>If you are experiencing issues placing an order try the following steps: Confirm your billing information is correct, especially your zipcode. Verify with your bank the transaction has been approved.<\/p><p>Should you continue to experience issues, please contact our Customer Experience team.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_nqJrjq",
+        "item_nMAKnf",
+        "item_Rp6hdH"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "",
+        "content": "<h3>Payment<\/h3><p><\/p>",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    },
+    "faq_i4RxjX": {
+      "type": "faq",
+      "blocks": {
+        "item_9DMiLf": {
+          "type": "item",
+          "settings": {
+            "title": "What is the warranty on S'well products?",
+            "content": "<p>S'well offers a Lifetime Limited Warranty. This fine product is warranted to be free from defects in material and workmanship. Any piece found to be defective under normal use and care will be replaced at no charge with the same item or an item of equal or better value. Individual pieces should be returned postage prepaid to:<\/p><p>S'well, c\/o Lifetime Brands, Inc., Customer Service Department, P.O. Box 9750, Trenton, NJ 08650‑1750.<\/p><p>You may have other rights, which vary from state to state. Residents of the state of California please call <a href=\"tel:800-252-3390\">(800) 252‑3390<\/a> for further instructions.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_9DMiLf"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "",
+        "content": "<h3>Warranty Information<\/h3><p><\/p>",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    },
+    "faq_tN93rM": {
+      "type": "faq",
+      "blocks": {
+        "item_JpfAqN": {
+          "type": "item",
+          "settings": {
+            "title": "Who should I contact for press inquiries?",
+            "content": "<p>For all press inquiries please contact us at <a href=\"mailto:press@swell.com\" target=\"_blank\">press@swell.com<\/a><\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_JpfAqN"
+      ],
+      "settings": {
+        "full_width": true,
+        "subheading": "",
+        "title": "",
+        "content": "<h3>Press Inquiries<\/h3><p><\/p>",
+        "team_avatar_width": 160,
+        "support_hours": "",
+        "answer_time": "",
+        "button_text": "",
+        "button_url": "",
+        "text_position": "center",
+        "background": "#f2f2f2",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "button_background": "",
+        "button_text_color": "",
+        "accordion_background": "#ffffff",
+        "accordion_text_color": ""
+      }
+    },
+    "rich_text_JwHmpM": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MDCbch": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "Can't Find Your Answer?",
+            "heading_tag": "h3",
+            "text_color": "",
+            "gradient": ""
+          }
+        },
+        "richtext_W8MjrR": {
+          "type": "richtext",
+          "settings": {
+            "content": "<h1>CAN'T FIND YOUR ANSWER?<\/h1><h5>Contact Us<\/h5><p>Submit an email to <a href=\"mailto:info@swell.com\" target=\"_blank\" title=\"mailto:info@swell.com\">info@Swell.com<\/a> detailing your request, and where possible please include your order number.<\/p><p>Our S'well Experts will answer your request within 24 hours (during business hours M-F). For time sensitive issues, please contact us at 1-877-801-6143 Monday through Friday between the hours of 9AM and 7PM EST.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MDCbch",
+        "richtext_W8MjrR"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "medium",
+        "text_position": "center",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_overlay_b6GCpj",
+    "main",
+    "faq_RwBeMW",
+    "faq_JGWd9d",
+    "faq_8mbatH",
+    "faq_tdAzQD",
+    "faq_i4RxjX",
+    "faq_tN93rM",
+    "rich_text_JwHmpM"
+  ]
+}

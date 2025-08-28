@@ -1,0 +1,24 @@
+{% comment %} Custom collection template used by LTB Theme Extensions to grab all the products in a collection and bypass Shopify's product limit {% endcomment %}
+{%- layout none -%}
+
+{%- paginate collection.products by 1000 -%}
+  {%- assign collection_count = 0 -%}
+  {%- capture collection_json -%}
+    {%- for product in collection.products -%}
+
+      {%- unless collection_count == 0 -%},{%- endunless -%}
+      {%- include 'json--product', product: product, order: forloop.index -%}
+      {%- assign collection_count = collection_count | plus: 1 -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+{%- endpaginate -%}
+
+{
+  "productCount": {{ collection_count | json }},
+  "products": [{{- collection_json -}}],
+  "tags": [
+    {%- for tag in collection.tags -%}
+      {{- tag | json -}}{%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+  ]
+}

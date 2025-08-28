@@ -1,0 +1,227 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "120ch"
+      }
+    },
+    "image_with_text_overlay_8rJUtg": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "richtext_4ezEGT": {
+          "type": "richtext",
+          "settings": {
+            "content": "<h1>THE PERFECT CORPORATE GIFT.</h1><p></p><p></p>"
+          }
+        },
+        "button_tfqwiX": {
+          "type": "button",
+          "settings": {
+            "style": "fill",
+            "size": "lg",
+            "text": "Apply Now",
+            "url": "https://business.swell.com/apply",
+            "background": "#ffffff",
+            "text_color": "#1a1a1a"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_4ezEGT",
+        "button_tfqwiX"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "lg",
+        "image": "shopify://shop_images/Swell-Corporate-Gifts-40oz-Pistachio-Tumbler-XL.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "media_with_text_tKCMRR": {
+      "type": "media-with-text",
+      "blocks": {
+        "image_NYgBtJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Corporate-Sales-Moonstone-Salad-Bowl.jpg",
+            "media_width": 50,
+            "media_position": "start",
+            "text_position": "place-self-center text-center",
+            "icon": "none",
+            "icon_width": 48,
+            "subheading": "",
+            "title": "Brand Power",
+            "content": "<p><strong>Corporations want best-in-class products. S'well's hybrid approach fusing fashion and function has earned its premium position in the industry. From the iconic 17oz Original Bottle that quickly made S'well a household name, to the Salad Bowl Kit that went viral on TikTok as a workplace essential, we have all of your corporate gifting needs covered!</strong></p>",
+            "link_text": "",
+            "link_url": "",
+            "background": "#ebdffb",
+            "background_gradient": "",
+            "text_color": "#000000",
+            "text_gradient": "",
+            "button_background": "",
+            "button_text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_NYgBtJ"
+      ],
+      "settings": {
+        "full_width": true,
+        "spacing": "none"
+      }
+    },
+    "multi_column_9hffx6": {
+      "type": "multi-column",
+      "blocks": {
+        "item_naPTDP": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Corporate-Sales-Moonstone-Collection.jpg",
+            "column_size": "4",
+            "title": "LOOKS GOOD, PERFORMS BEAUTIFULLY",
+            "heading_tag": "h5",
+            "content": "<p>Utilization of award-winning design capabilities enabled S'well to gain the reputation as a \"fashion accessory\", setting it apart from all other brands in the drinkware category. Our Therma-S'well® Technology keeps beverages hotter and colder for longer, outperforming even our performance-based peers.</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_KzfY7m": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Corporate-Sales-Onyx-Tumbler.jpg",
+            "column_size": "4",
+            "title": "UNPARALLELED LEVEL OF SERVICE",
+            "heading_tag": "h5",
+            "content": "<p>S'well has a proven track record of success providing unparalleled level of service to our corporate clients by ensuring fast turnaround times, deep inventory, and excellent customer service.</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_Ce6ELb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Corporate-Sales-Moonstone-Onyx-Mug.jpg",
+            "column_size": "4",
+            "title": "A BRAND THAT GIVES BACK",
+            "heading_tag": "h5",
+            "content": "<p>Philanthropy has always been important to S'well. Through a special partnership with Daily Karma, we continue to make giving a part of our brand identity.</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        },
+        "item_ATfmQx": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Corporate-Sales-Onyx-Explorer.jpg",
+            "column_size": "4",
+            "title": "CREDIBILITY IN SUSTAINABILITY",
+            "heading_tag": "h5",
+            "content": "<p>We are a mission-driven company, founded with the goal to rid the world of single-use plastic, with affluence in the sustainability space.</p>",
+            "link_url": "",
+            "link_text": "",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "item_naPTDP",
+        "item_KzfY7m",
+        "item_Ce6ELb",
+        "item_ATfmQx"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "gap": "medium",
+        "text_alignment": "start",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "rich_text_F6GHhV": {
+      "type": "rich-text",
+      "blocks": {
+        "richtext_BmCcxL": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Questions about S'well Bottles & Products Sales or Custom Branded Water Bottle orders? Contact our team at <a href=\"mailto:corporatesales@swell.com\" target=\"_blank\">corporatesales@swell.com</a>.  If you are a promotional products distributor (ASI/PPAI) please contact us at <a href=\"mailto:promo@swell.com\" target=\"_blank\" title=\"mailto:promo@swell.com\">promo@swell.com</a> </p>"
+          }
+        },
+        "button_83mCWw": {
+          "type": "button",
+          "settings": {
+            "style": "fill",
+            "size": "xl",
+            "text": "Apply Now",
+            "url": "https://business.swell.com/apply",
+            "background": "",
+            "text_color": ""
+          }
+        },
+        "richtext_KjCipb": {
+          "type": "richtext",
+          "settings": {
+            "content": "<p>Already have an account?</p>"
+          }
+        },
+        "button_EGUehP": {
+          "type": "button",
+          "settings": {
+            "style": "outline",
+            "size": "sm",
+            "text": "Sign In",
+            "url": "https://business.swell.com/login",
+            "background": "",
+            "text_color": ""
+          }
+        }
+      },
+      "block_order": [
+        "richtext_BmCcxL",
+        "button_83mCWw",
+        "richtext_KjCipb",
+        "button_EGUehP"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "center",
+        "background": "#ffffff",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_8rJUtg",
+    "media_with_text_tKCMRR",
+    "multi_column_9hffx6",
+    "rich_text_F6GHhV"
+  ]
+}

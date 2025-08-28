@@ -1,0 +1,266 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "content_width": "120ch"
+      }
+    },
+    "image_with_text_overlay_g73KW9": {
+      "type": "image-with-text-overlay",
+      "blocks": {
+        "richtext_EGeHe9": {
+          "type": "richtext",
+          "settings": {
+            "content": "<h2>Holiday Gift Guide</h2>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_EGeHe9"
+      ],
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Hero_1.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-end-start sm:text-start",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "multi_column_WWFRDG": {
+      "type": "multi-column",
+      "blocks": {
+        "item_nz7CyM": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Barware.jpg",
+            "column_size": "2",
+            "title": "For The Holiday Host",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "shopify://collections/barware",
+            "link_text": "Shop Now",
+            "link_style": "link"
+          }
+        },
+        "item_yYka3z": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Eat.jpg",
+            "column_size": "2",
+            "title": "For The Meal Prepper",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "shopify://collections/eat",
+            "link_text": "Shop Now",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "item_nz7CyM",
+        "item_yYka3z"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": true,
+        "gap": "medium",
+        "text_alignment": "start",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "image_with_text_overlay_UBiRJk": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "full_width": true,
+        "allow_transparent_header": false,
+        "enable_parallax": false,
+        "image_size": "auto",
+        "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Drink.jpg",
+        "mobile_text_position": "place-self-center text-center",
+        "desktop_text_position": "sm:place-self-center sm:text-center",
+        "text_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_DJmgBf": {
+      "type": "rich-text",
+      "blocks": {
+        "richtext_GW6Ryx": {
+          "type": "richtext",
+          "settings": {
+            "content": "<h5>Sips For Everyone On Your List</h5><p><a href=\"/collections/drink\" title=\"Drink\"><strong>Shop Now</strong></a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_GW6Ryx"
+      ],
+      "settings": {
+        "full_width": true,
+        "content_width": "small",
+        "text_position": "start",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "multi_column_qPiWrf": {
+      "type": "multi-column",
+      "blocks": {
+        "item_xxUrTK": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Set.jpg",
+            "column_size": "2",
+            "title": "Holiday Sets That Spread The S'well Spirit",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "shopify://collections/sets",
+            "link_text": "Shop Now",
+            "link_style": "link"
+          }
+        },
+        "item_ycVx8C": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Travel.jpg",
+            "column_size": "2",
+            "title": "For The Organized Traveler",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "shopify://collections/travel",
+            "link_text": "Shop Now",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "item_xxUrTK",
+        "item_ycVx8C"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "gap": "medium",
+        "text_alignment": "start",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "multi_column_rRHGAV": {
+      "type": "multi-column",
+      "blocks": {
+        "item_GzPCHd": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Kids.jpg",
+            "column_size": "2",
+            "title": "For The Creative Kids",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "shopify://collections/kids",
+            "link_text": "Shop Now",
+            "link_style": "link"
+          }
+        },
+        "item_Ym39LA": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Swell-Holiday-Gift-Guide-Personalization.jpg",
+            "column_size": "2",
+            "title": "Personalized Styles They'll Love Year After Year",
+            "heading_tag": "h4",
+            "content": "",
+            "link_url": "shopify://collections/personalize",
+            "link_text": "Shop Now",
+            "link_style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "item_GzPCHd",
+        "item_Ym39LA"
+      ],
+      "settings": {
+        "full_width": true,
+        "stack_on_mobile": false,
+        "gap": "medium",
+        "text_alignment": "start",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
+    "featured_collection_NzGFd9": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "best-sellers",
+        "products": [
+          "swell-gift-card",
+          "crayola-x-swell-original-bottle-17oz",
+          "crayola-x-swell-traveler-with-flip-straw-lid-16oz",
+          "salad-bowl-kit",
+          "swell-eats-21-5oz",
+          "tumbler-xl-40oz"
+        ],
+        "full_width": true,
+        "stack_products": true,
+        "show_progress_bar": false,
+        "products_count": 6,
+        "products_per_row_mobile": "2",
+        "products_per_row_desktop": 3,
+        "subheading": "",
+        "title": "TRENDING",
+        "content": "",
+        "link_url": "shopify://collections/best-sellers",
+        "link_text": "View all",
+        "background": "",
+        "background_gradient": "",
+        "text_color": "",
+        "heading_color": "",
+        "heading_gradient": "",
+        "product_card_background": "",
+        "product_card_text_color": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_g73KW9",
+    "multi_column_WWFRDG",
+    "image_with_text_overlay_UBiRJk",
+    "rich_text_DJmgBf",
+    "multi_column_qPiWrf",
+    "multi_column_rRHGAV",
+    "featured_collection_NzGFd9"
+  ]
+}
